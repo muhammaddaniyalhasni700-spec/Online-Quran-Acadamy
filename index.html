@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head> 
+<style>
+
+
+
+
+*{
+
+margin: 0px;
+padding: 0px;
+box-sizing: border-box;
+
+
+}
+body{
+    background-color: bisque;
+}
+.nav{
+display: flex;
+justify-content: space-between;
+background-color: yellow;
+border-radius: 15px;
+padding: 2px;
+position: sticky;
+top: 0;
+left: 0;
+width: 100% ;
+
+}
+@media (max-width:768px){
+         
+    ul a{display: flex;
+    flex-direction: column;}}
+
+
+ul{
+    padding-left: 5px;
+    font-size: medium;
+    font-weight: bold;
+    align-content: center;
+margin-left: 20px;
+padding: 20px;
+
+}
+
+ a{
+
+
+text-decoration: none;
+color: black;
+font-weight: bold;
+font-family: sans-serif;
+
+}
+a:hover{
+    color:brown;
+    font-size: 20px;
+    text-decoration: underline;
+}
+.bar{
+list-style: none;
+display: flex;
+align-items: center;
+margin-right: 80px;
+gap: 20px;
+
+
+}
+
+.hero {
+height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+text-align: center;
+ background-image: url(hero.jpg); 
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+background-attachment: fixed;
+
+
+}
+
+.hero-content{
+color: white;
+background:rgba(0, 0, 0, 0.2) ;
+padding: 20px;
+border-radius: 10px;
+
+
+
+}
+
+.btn{
+
+display: inline-block;
+padding: 10px 20px;
+background: #0077cc;
+color: white;
+border-radius: 15px;
+margin-top: 10px;
+
+
+}
+
+.container{ 
+
+display: flex;
+align-items: center;
+    gap: 300px;
+    
+    
+    }
+.side-image{
+width: 400px;
+height: 350px;
+border-radius: 10px;
+margin-left:150px;
+  transition: transform 0.5s ease;
+}
+
+.side-image:hover{
+
+transform:scale(1.1)
+
+}
+
+
+.text{
+margin-right: 50px;
+
+}
+ h2{
+font-weight: bold;
+font-family: sans-serif;
+}
+
+ p{
+line-height: 1.8;
+    
+}
+
+
+
+
+.containercard2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.card{
+    width: 300px;
+    height: 350px;
+    border: 3px solid black;
+    border-radius: 20px;
+    text-align: center;
+    margin-top: 200px;
+    background-color: rgb(14, 201, 207);
+    color: white;
+      box-shadow: 2px 6px 4px rgb(38, 153, 230);
+  
+  animation: moveCard 3s ease-in-out infinite, textGlow 2s linear infinite;
+}
+@keyframes moveCard {
+    0% {
+        transform: translateY(0);
+         
+    }
+    50% {
+        transform: translateY(-30px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+.card button{
+
+margin-top: 10px;
+border-radius: 30px;
+width: 150px;
+height: 30px;
+background-color: rgb(174, 76, 76);
+color: white;
+
+
+}
+
+button:hover{
+    background-color: blue;
+    transition: 1s;
+}
+.card2 h1{
+    color: white;
+}
+.card2 p{
+    color: white;
+}
+.card2 button{
+margin-top: 10px;
+margin-bottom: 10px;
+color: white;
+background-color:rgb(174, 76, 76);
+border-radius: 30px;
+width: 150px;
+height: 30px;
+}
+
+
+.card2{
+      margin-top: 200px;
+    width: 300px;
+    height: 350px;
+    border: 3px solid black;
+    border-radius: 20px;
+    text-align: center;
+    background-color: rgb(14, 201, 207);
+      box-shadow: 2px 6px 4px rgb(38, 153, 230);
+      animation: moveCard 3s ease-in-out infinite, textGlow 2s linear infinite;
+}
+@keyframes moveCard {
+    0% {
+        transform: translateY(0);
+         
+    }
+    50% {
+        transform: translateY(-30px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+
+.images{
+
+   
+margin-top: 30px;
+width: 40px;
+ 
+}
+#insta{
+    margin-top:30px;}
+    
+
+
+
+
+.container3{
+
+ margin: 50px;
+display: flex;
+gap: 40px;
+align-self: center;
+justify-content: center;
+
+
+}
+.cardf{
+
+width: 500px;
+    background-color: #f7cccc;
+    border-radius: 5px;
+    transition: transform 0.5s ease;
+
+}
+.cardf:hover {
+  transform:scale(1.1)
+}
+.cardf img{
+    width: 500px;
+height: 350px;
+
+
+}
+
+
+.cardf-content{
+padding: 20px;
+
+}
+.cardf-content h2 {
+
+padding: 10px;
+    font-size: 25px;
+   margin: 0%; 
+color: #333;
+}
+.cardf-content p {
+    color: #414040;
+    font-size: 15px;
+    line-height: 1.5;
+} 
+
+   
+.container4{
+
+ margin: 10px;
+padding: 5px;
+display: flex;
+
+align-self: center;
+justify-content: center;
+
+
+} 
+.cardf4{
+
+width: 500px;
+
+    background-color: #f7cccc;
+    border-radius: 5px;
+    transition: transform 0.5s ease;
+
+}
+.cardf4:hover {
+  transform: scale(1.2);
+}
+.cardf4 img{
+    width: 500px;
+height: 350px;
+
+}
+.cardf4-content{
+padding: 20px;
+
+}
+.cardf4-content h2 {
+
+padding: 5px;
+    font-size: 25px;
+   margin: 0%; 
+color: #333;
+}
+.cardf4-content p {
+    color: #484242;
+    font-size: 15px;
+    line-height: 1.5;
+} 
+.service{
+    text-align: center;
+    margin-top:  100px;
+    font-size: xx-large;
+
+}
+.about{
+     text-align: center;
+    margin-top:  100px;
+    font-size: xx-large;
+}
+.Media{
+     text-align: center;
+    margin-top:  100px;
+    font-size: xx-large;
+}
+@media (max-width:600px){
+    body{font-size: 14px;
+        margin: 5px;
+    }
+  .container{
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+
+.contact{
+    margin: 50px 20px;
+
+}
+.contact h1{
+    text-align: center;
+    
+    font-size: 60px;
+}
+/* .second{
+
+padding: 0;
+display: flex;
+gap: 20px;
+align-self: center;
+justify-content: center;
+
+ background-color: #fff;
+    border-radius: 6px;
+     transition: transform 0.3s;
+}
+.secondcont:hover{
+     transform: translateY(-5px);
+
+}
+.secondcont img{
+    width: 200px;
+}
+.card2f{
+    width: 400px;
+    background-color: #fff;
+    border-radius: 6px;
+    height: 230px;
+     transition: transform 0.3s;
+    
+}
+
+.card2f:hover{
+
+     transform: translateY(-5px);
+}
+}
+.secondcont{
+
+    width: 200px; */
+   
+
+
+
+
+
+
+
+
+</style>
+<body>
+    <nav>
+<div class="nav">
+
+<ul>
+ 
+   <i >KHAZINAT UL QURAN</i>
+   <img src="earth-globe.png"  alt="">
+</ul>
+<div class="bar">
+<LI><a href="index.html"> Home</a> </LI>
+<LI > <a href=" #About">About</a></LI>
+<LI> <a href=" #Services"> Our Service</a></LI>
+<LI> <a href=" #Contact"> Contact</a></LI>
+<LI> <a href="#Media">Media</a> </LI>
+<span class="material-icons"></span>
+</div>
+</div>
+
+<section class="hero">
+
+<div class="hero-content ">
+<h1>
+Welcome to Online Quran Academy
+
+</h1>
+
+<p> Learn the Quran with ease and confidence</p>
+
+<a href=" #About" class="btn"> Get Started</a>
+</div>
+
+</section>
+
+
+
+
+
+
+
+
+
+<div class="about"><h1 id="About">About Us</h1></div>
+
+
+<section class="About">
+
+<div class="container">
+<img src="about.jpg" alt="" class="side-image">
+
+<div class="text">
+
+<h2 >
+    About Khazinat ul Quran
+</h2>
+
+<p>  Welcome to Khazinatul Quran, your global sanctuary for learning the Holy Quran online. Our name, "Khazinatul Quran," translates to "Treasury of the Quran," reflecting our mission to unlock and share the profound wisdom and spiritual riches contained within Allah's sacred book.</p>
+</div>
+
+</div>
+
+
+</section>
+
+
+
+&nbsp;
+&nbsp;&nbsp;
+&nbsp;
+&nbsp;&nbsp;
+
+
+
+
+<section>
+ 
+
+
+
+<section class="Media"><h1 id="Media">Social Media Platforms</h1></section>
+
+<!-- card1 -->
+
+<div class="containercard2 2">
+
+        <div class="card">
+ <img src="twitter.jpg" alt="" width="40px" heigh="20px" class="images">
+<h1>TWITTER</h1>
+<P>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur, impedit. Optio ullam doloremque illo in repellat deserunt aliquid natus, facere beatae saepe nemo consequuntur doloribus culpa cupiditate pariatur fuga libero.</P>
+
+<BUtton>READ MORE</BUtton>
+
+
+
+        </div>
+
+
+
+<!-- card2 -->
+
+<div class="card">
+ <img src="youtube.jpg" alt="" width="20px" heigh="20px" class="images">
+<h1>YOUTUBE</h1>
+<P>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur, impedit. Optio ullam doloremque illo in repellat deserunt aliquid natus, facere beatae saepe nemo consequuntur doloribus culpa cupiditate pariatur fuga libero.</P>
+
+<BUtton>READ MORE</BUtton>
+
+</div>
+
+<!-- card3 -->
+
+<div class="card2">
+    <img src="instagram.jpg" alt="" width="20px" heigh="20px" id="insta" class="images">
+<h1>INSTAGRAM</h1>
+<P>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur, impedit. Optio ullam doloremque illo in repellat deserunt aliquid natus, facere beatae saepe nemo consequuntur doloribus culpa cupiditate pariatur fuga libero.</P>
+
+<BUtton>READ MORE</BUtton>
+
+</div>
+
+</div>
+
+
+    
+</section>
+
+
+
+
+<section>
+    
+    <div class="service"><h1 id="Services">Our Services </h1></div>
+    
+   <div class="container3">
+
+<div class="cardf">
+<img src="classes.jpg" alt="">
+<div class="cardf-content">
+<h2>ONLINE CLASSES</h2>
+<p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Repudiandae nesciunt quo explicabo voluptatibus aperiam aliquam perspiciatis natus culpa maxime saepe, earum dolorum delectus. </p>
+</div>
+</div>
+
+<div class="cardf">
+<img src="staff.jpg" alt="">
+<div class="card-content">
+<h2>OUR STAFF</h2>
+<p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Repudiandae nesciunt quo explicabo voluptatibus aperiam aliquam perspiciatis natus culpa maxime saepe, earum dolorum delectus. </p>
+</div>
+</div>
+
+
+</div>
+
+
+   <div class="container4">
+
+<div class="cardf4">
+<img src="SERVICES.COM.jpg" alt="">
+<div class="cardf4-content">
+<h2>OUR SERVICES</h2>
+<p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Repudiandae nesciunt quo explicabo voluptatibus aperiam aliquam perspiciatis natus culpa maxime saepe, earum dolorum delectus. </p>
+</div>
+</div>
+
+</div>
+
+
+
+
+  
+    
+    
+    </section>
+<section class="contact"><h1 id="Contact">Contact Us</h1>
+<br><br>
+<img src="call.png" alt="" width="20" margin="40px">
+0345-2176066
+<br><br>
+<img src="gmail.png" alt="" width="20">
+  muhammad.daniyalhasni700@gmail.com
+
+
+
+
+
+
+
+</section>
+
+ </nav>
+    
+</body>
+</html>
